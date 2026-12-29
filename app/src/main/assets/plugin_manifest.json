@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "id": "torrserver",
+  "name": "TorrServer Engine",
+  "version": "MatriX.153",
+  "binary": "libtorrserver.so",
+  "defaultPort": 8090
+}
